@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rishikesh + Snow Trek · 18–25 Dec 2026</title>
+<title>Rishikesh + Snow Trek · 18–26 Dec 2026</title>
 <meta name="description" content="Ahmedabad → Haridwar · Rishikesh · Deoria Tal · Chopta–Tungnath snow trek. Plan, trains, costs, photos.">
-<meta property="og:title" content="Rishikesh + Snow Trek · 18–25 Dec">
+<meta property="og:title" content="Rishikesh + Snow Trek · 18–26 Dec">
 <meta property="og:description" content="Full plan: Haridwar, Rishikesh, Deoria Tal and the Tungnath snow trail. Trains, prices, photos.">
 <meta property="og:image" content="photos/tungnath-in-winter.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,6 +69,32 @@ td.best{font-weight:700;color:var(--pine)}
 .gallery figcaption{font-size:.8rem;color:var(--muted);padding:3px 2px 0}
 .btn{display:inline-block;background:var(--pine);color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600;margin:6px 0}
 ul.tight{margin:.4em 0;padding-left:1.2em}ul.tight li{margin:.2em 0}
+
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 4px}
+.plan{font:inherit;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.plan b{font-size:.95rem}.plan span{font-size:.85rem;font-weight:600}.plan em{font-style:normal;font-size:.75rem;color:var(--muted)}
+.plan.on{border-color:var(--pine);background:#eef6f1;box-shadow:0 2px 8px rgba(31,77,63,.15)}
+.note{font-size:.88rem;color:var(--muted)}
+.day{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:18px 0}
+.day.trek{border-color:#b9d4c6}
+.dhead{position:relative;color:#fff;min-height:190px;display:flex;align-items:flex-end;background:#1d2b36}
+.dhead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dhead::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.78))}
+.dtxt{position:relative;z-index:1;padding:14px 16px}
+.dn{font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.92}
+.dtxt h3{font-size:1.35rem;margin:.15em 0 .2em}
+.where{font-size:.88rem;opacity:.95}
+ol.stops{list-style:none;margin:0;padding:6px 16px 4px}
+ol.stops li{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);align-items:flex-start}
+ol.stops li:last-child{border-bottom:0}
+ol.stops img{width:112px;height:80px;object-fit:cover;border-radius:8px;flex:none}
+ol.stops .t{display:inline-block;font-variant-numeric:tabular-nums;font-weight:700;font-size:.8rem;color:#fff;background:var(--glacier);border-radius:6px;padding:1px 7px;margin-right:6px}
+.day.trek ol.stops .t{background:var(--pine)}
+ol.stops b{font-size:.98rem}
+ol.stops p{margin:.25em 0 0;font-size:.9rem;color:#2b3a46}
+.night{background:#f3f6f9;padding:10px 16px;font-size:.88rem;font-weight:600;color:#33495a}
+details.more{margin:8px 0 16px}details.more summary{cursor:pointer;font-weight:600;color:var(--glacier);padding:8px 0}
+@media(max-width:600px){.plans{grid-template-columns:1fr}ol.stops img{width:92px;height:70px}.dhead{min-height:170px}}
 footer{max-width:980px;margin:40px auto 0;padding:24px 20px 40px;color:var(--muted);font-size:.78rem;border-top:1px solid var(--line)}
 footer a{color:var(--muted)}
 @media(max-width:600px){.strip{grid-template-columns:1fr 1fr}.strip figure:nth-child(3){display:none}}
@@ -81,17 +107,17 @@ footer a{color:var(--muted)}
   <h1>Rishikesh &amp; a little snow</h1>
   <p>Haridwar aarti, two lazy days in Rishikesh, then a short Himalayan trek with real snow on a proper trail. No 6-day expedition, no knee-deep wading.</p>
   <div class="chips">
-   <span class="chip">18 → 25 Dec 2026</span>
+   <span class="chip chip-dates">18 → 25 Dec 2026</span><span class="chip">3 start-date options</span>
    <span class="chip">From Ahmedabad / Vadodara</span>
    <span class="chip">3AC / 2AC</span>
    <span class="chip">Max ~5 km a day</span>
-   <span class="chip">≈ ₹17–19k per person (2AC)</span>
+   <span class="chip">≈ ₹15–19k per person (2AC)</span>
   </div>
  </div>
 </header>
 
 <nav>
- <a href="#snow">Snow?</a><a href="#treks">Treks</a><a href="#plan">Day plan</a><a href="#trains">Trains</a><a href="#cost">Cost</a><a href="#book">Book</a><a href="#photos">Photos</a>
+ <a href="#snow">Snow?</a><a href="#treks">Treks</a><a href="#plan">Timeline</a><a href="#trains">Trains</a><a href="#cost">Cost</a><a href="#book">Book</a><a href="#photos">Photos</a>
 </nav>
 
 <section id="snow">
@@ -102,7 +128,7 @@ footer a{color:var(--muted)}
   <figure><img src="photos/tungnath-winter-approach.jpg" alt="Approaching Tungnath on a winter morning" loading="lazy"><figcaption>Approaching Tungnath on a winter morning</figcaption></figure>
   <figure><img src="photos/chopta-snow.jpg" alt="Chopta snow" loading="lazy"><figcaption>Chopta forest with patchy snow</figcaption></figure>
  </div>
- <div class="callout"><b>What to expect around 22–23 Dec:</b> anything from patchy snow to about 1–2 ft on the Tungnath path, depending on recent snowfall. Snow isn't guaranteed this early. If there's been a fresh heavy fall, the road to Chopta can close for a day or two and guides won't take groups up. That's exactly the "snow too heavy, trek off" safety rule you want.</div>
+ <div class="callout"><b>What to expect on trek day 3 (around 23–24 Dec):</b> anything from patchy snow to about 1–2 ft on the Tungnath path, depending on recent snowfall. Snow isn't guaranteed this early. If there's been a fresh heavy fall, the road to Chopta can close for a day or two and guides won't take groups up. That's exactly the "snow too heavy, trek off" safety rule you want.</div>
  <div class="callout warn"><b>What we're skipping:</b> Kedarkantha and other deep-snow treks. They take 5–6 days, with long days in thick snow.</div>
 </section>
 
@@ -156,60 +182,186 @@ footer a{color:var(--muted)}
 </section>
 
 <section id="plan">
- <h2>Day-by-day plan</h2>
- <ol class="days">
-  <li><div class="d">Fri 18 Dec</div><h3>Night train from Vadodara</h3><p>12953 Tejas Rajdhani at 21:54 (or Duronto at 18:35 / Rajdhani at 23:59). Vadodara is about 1.5 hrs from Ahmedabad.</p></li>
-  <li><div class="d">Sat 19 Dec</div><h3>Delhi → Haridwar</h3><p>Reach Delhi in the morning, then train or bus to Haridwar (4–5 hrs). Evening <b>Ganga Aarti at Har Ki Pauri</b>. Stay in Haridwar.</p></li>
-  <li><div class="d">Sun 20 Dec</div><h3>Rishikesh day</h3><p>Optional early Kunjapuri sunrise. Ram Jhula, Laxman Jhula, the Beatles Ashram cafés, and Neer Garh waterfall. Evening aarti at Triveni Ghat or Parmarth. Stay in Rishikesh.</p></li>
-  <li class="trek"><div class="d">Mon 21 Dec · Trek day 1</div><h3>Rishikesh → Sari village</h3><p>About 7 hrs of scenic driving along the Ganga, past Devprayag and Rudraprayag. If you arrive early, do the Deoria Tal walk at sunset; otherwise go in the morning.</p></li>
-  <li class="trek"><div class="d">Tue 22 Dec · Trek day 2</div><h3>Deoria Tal → Chopta</h3><p>Sunrise at the lake (2.5 km). Drive to Chopta and stay in a camp or homestay among snow-dusted forest.</p></li>
-  <li class="trek"><div class="d">Wed 23 Dec · Trek day 3</div><h3>Tungnath in the snow → back to Rishikesh</h3><p>3.5 km up the snowy path. Chandrashila only if it's safe. Drive back and reach Rishikesh or Haridwar by night.</p></li>
-  <li><div class="d">Thu 24 Dec</div><h3>Haridwar → home</h3><p>19020 Haridwar → Vadodara at 13:30. Morning free for last shopping or a ghat visit.</p></li>
-  <li><div class="d">Fri 25 Dec</div><h3>Home</h3><p>Reach Vadodara at 14:25, then Ahmedabad by evening.</p></li>
- </ol>
- <div class="callout"><b>If the trek gets cancelled because of snow:</b> stay in Rishikesh and do Kunjapuri, the waterfalls, a café-hopping day and maybe rafting (cold in Dec!). Or do a Dhanaulti / Surkanda Devi day trip, which often has snow and only a short walk.</div>
+ <h2>Day-by-day timeline</h2>
+ <p class="lede">The start date isn't final yet. Pick an option and every date below updates. Each stop shows roughly when we reach it and what it looks like.</p>
+
+ <div class="plans" role="tablist">
+  <button class="plan" data-plan="A" role="tab"><b>Option A</b><span>Leave Fri 18 night</span><em>via Delhi · home 25 Dec</em></button>
+  <button class="plan" data-plan="B" role="tab"><b>Option B</b><span>Leave Sat 19 morning</span><em>direct train · home 26 Dec</em></button>
+  <button class="plan" data-plan="C" role="tab"><b>Option C</b><span>Leave Sun 20 morning</span><em>best waitlist · home 26 Dec</em></button>
+ </div>
+ <div id="plan-summary" class="callout"></div>
+
+ <div id="timeline"></div>
+ <div class="callout"><b>If the trek gets cancelled because of heavy snow:</b> stay in Rishikesh and do Kunjapuri, the waterfalls, café-hopping and maybe rafting (cold in Dec!). Or do a Dhanaulti / Surkanda Devi day trip, which often has snow and only a short walk.</div>
 </section>
 
 <section id="trains">
- <h2>Trains (3AC / 2AC only)</h2>
- <p class="lede">Checked on ConfirmTkt on 6 Dec 2026. <b>Everything is waitlisted</b>, so book early and keep Tatkal as a backup: it opens the day before travel, at 10:00 for AC. Lower WL numbers are better.</p>
-
- <h3>Going: Vadodara → Delhi, Fri 18 Dec night</h3>
- <div class="tw"><table>
-  <tr><th>Train</th><th>Departs → Arrives</th><th>3AC</th><th>2AC</th></tr>
-  <tr><td>12953 Tejas Rajdhani</td><td class="num">21:54 → 09:43 NZM</td><td class="num">₹2,565 · WL 20</td><td class="num best">₹3,480 · WL 5</td></tr>
-  <tr><td>12263 Duronto</td><td class="num">18:35 → 07:00 NZM</td><td class="num">₹2,355 · WL 16</td><td class="num best">₹3,235 · WL 7</td></tr>
-  <tr><td>12431 Rajdhani</td><td class="num">23:59 → 12:30 NZM</td><td class="num">₹2,275 · WL 23</td><td class="num best">₹3,155 · WL 7</td></tr>
-  <tr><td>12951 Tejas Rajdhani</td><td class="num">21:16 → 08:32 NDLS</td><td class="num">₹2,580 · WL 25</td><td class="num">₹3,510 · WL 10</td></tr>
-  <tr><td>12925 Paschim Exp</td><td class="num">17:50 → 10:40 NDLS</td><td class="num">₹1,390 · WL 22</td><td>Full</td></tr>
-  <tr><td>12216 Garib Rath</td><td class="num">17:00 → 11:00 DEE</td><td class="num">₹1,015 · WL 26</td><td>—</td></tr>
- </table></div>
- <p style="font-size:.9rem;color:var(--muted);margin-top:-12px">Direct alternative: <b>19019</b> leaves Vadodara at 06:43 on Sat 19 Dec and reaches Haridwar at 07:50 on the 20th. 2AC WL 6 (≈₹2,180), 3AC WL 15 (≈₹1,530). Cheaper with no change in Delhi, but you lose a day.</p>
-
- <h3>Coming back: Thu 24 Dec</h3>
- <div class="tw"><table>
-  <tr><th>Train</th><th>Departs → Arrives</th><th>3AC</th><th>2AC</th></tr>
-  <tr><td>19020 Haridwar → Vadodara</td><td class="num">13:30 → 14:25 (25 Dec)</td><td class="num">₹1,530 · WL 46</td><td class="num best">₹2,180 · WL 17</td></tr>
-  <tr><td>22918 Haridwar → Vadodara SF</td><td class="num">17:20 → 10:49 (25 Dec)</td><td class="num">₹1,575 · WL 88</td><td class="num">₹2,230 · WL 40</td></tr>
-  <tr><td>19032 Yoga Exp Haridwar → Sabarmati</td><td class="num">15:59 → 15:20 (25 Dec)</td><td class="num">₹1,510 · WL 54</td><td class="num">₹2,155 · WL 38</td></tr>
-  <tr><td>12904 Golden Temple, Delhi NZM → Vadodara</td><td class="num">04:00 → 18:01</td><td class="num">₹1,380 · WL 37</td><td class="num">₹1,945 · WL 16</td></tr>
- </table></div>
- <p style="font-size:.9rem;color:var(--muted);margin-top:-12px">Coming back on Fri 25 Dec instead: 19020 has 2AC WL 13 and 3AC WL 33, reaching Vadodara on the 26th.</p>
+ <h2>Trains for the option you picked</h2>
+ <p class="lede">Checked on ConfirmTkt on 6 Dec 2026. <b>Everything is waitlisted</b>, and lower WL numbers are better. Book early and keep Tatkal as a backup: it opens the day before travel, at 10:00 for AC.</p>
+ <div id="train-tables"></div>
+ <details class="more"><summary>All other trains we checked (18–20 Dec out, 24–25 Dec back)</summary>
+  <div class="tw"><table>
+   <tr><th>Date</th><th>Train</th><th>Departs → Arrives</th><th>3AC</th><th>2AC</th></tr>
+   <tr><td>18 Dec</td><td>12263 Duronto</td><td class="num">Vadodara 18:35 → NZM 07:00</td><td class="num">₹2,355 · WL 16</td><td class="num">₹3,235 · WL 7</td></tr>
+   <tr><td>18 Dec</td><td>12431 Rajdhani</td><td class="num">Vadodara 23:59 → NZM 12:30</td><td class="num">₹2,275 · WL 23</td><td class="num">₹3,155 · WL 7</td></tr>
+   <tr><td>18 Dec</td><td>12925 Paschim Exp</td><td class="num">Vadodara 17:50 → NDLS 10:40</td><td class="num">₹1,390 · WL 22</td><td>Full</td></tr>
+   <tr><td>19 Dec</td><td>12431 Rajdhani</td><td class="num">Vadodara 23:59 → NZM 12:30</td><td class="num">₹2,275 · WL 9</td><td class="num">₹3,155 · WL 4</td></tr>
+   <tr><td>19 Dec</td><td>12953 Tejas Rajdhani</td><td class="num">Vadodara 21:54 → NZM 09:43</td><td class="num">₹2,565 · WL 18</td><td class="num">₹3,480 · WL 8</td></tr>
+   <tr><td>20 Dec</td><td>22413 Rajdhani</td><td class="num">Vadodara 23:59 → NZM 12:30</td><td class="num">₹2,275 · WL 7</td><td class="num">₹3,155 · WL 4</td></tr>
+   <tr><td>20 Dec</td><td>12925 Paschim Exp</td><td class="num">Vadodara 17:50 → NDLS 10:40</td><td class="num">₹1,390 · WL 17</td><td class="num">₹1,955 · WL 7</td></tr>
+   <tr><td>20 Dec</td><td>12907 Sampark Kranti</td><td class="num">Vadodara 22:29 → NZM 10:15</td><td class="num">₹1,380 · WL 15</td><td class="num">₹1,945 · WL 6</td></tr>
+   <tr><td>20 Dec</td><td>12493 Darshan Exp</td><td class="num">Vadodara 18:35 → NZM 07:00</td><td class="num">₹1,380 · WL 20</td><td class="num">₹1,945 · WL 7</td></tr>
+   <tr><td>24 Dec</td><td>22918 Haridwar–Bandra SF</td><td class="num">Haridwar 17:20 → Vadodara 10:49</td><td class="num">₹1,575 · WL 88</td><td class="num">₹2,230 · WL 40</td></tr>
+   <tr><td>24 Dec</td><td>19032 Yoga Exp</td><td class="num">Haridwar 15:59 → Sabarmati 15:20</td><td class="num">₹1,510 · WL 54</td><td class="num">₹2,155 · WL 38</td></tr>
+   <tr><td>24 Dec</td><td>12904 Golden Temple</td><td class="num">Delhi NZM 04:00 → Vadodara 18:01</td><td class="num">₹1,380 · WL 37</td><td class="num">₹1,945 · WL 16</td></tr>
+  </table></div>
+  <p class="note">There's no direct Haridwar → Vadodara train on 26 Dec, so every option comes back on the 24th or 25th.</p>
+ </details>
 </section>
+
+<script>
+const P = f => 'photos/' + f + '.jpg';
+// Each block is one day. Stops: [time, title, detail, photo?]
+const BLOCKS = {
+ outA: { place:'Ahmedabad → Vadodara → on the train', night:'On the train (2AC)', title:'We leave',
+  stops:[
+   ['19:30','Leave Ahmedabad','Car or local train to Vadodara, about 1.5 hrs.'],
+   ['21:54','12953 Tejas Rajdhani from Vadodara','2AC berths, dinner served on board. Sleep through Rajasthan.','rajdhani'],
+  ]},
+ delhiHaridwar: { place:'Delhi → Haridwar', night:'Haridwar, near Har Ki Pauri', title:'Delhi in the morning, Ganga Aarti in the evening',
+  stops:[
+   ['09:43','Reach Hazrat Nizamuddin, Delhi','Breakfast near the station.'],
+   ['11:00','Delhi → Haridwar','Train or Volvo bus, about 5 hrs. Plains turn into Shivalik hills near the end.','haridwar-station'],
+   ['16:30','Check in near Har Ki Pauri','Drop bags, freshen up, walk to the ghat.'],
+   ['18:00','Ganga Aarti at Har Ki Pauri','Hundreds of lamps on the river with bells and chanting. Reach by 17:30 to get a step to sit on.','harkipauri-aarti'],
+   ['20:00','Night walk on the ghats','The clock tower and lit-up ghats. Street food: kachori, aloo puri, rabri.','harkipauri-night'],
+  ]},
+ train19019: { place:'Vadodara → (whole day on the train) → Haridwar', night:'On the train (2AC)', title:'The direct train: one long, lazy train day',
+  stops:[
+   ['05:30','Leave Ahmedabad early','Reach Vadodara by 06:30.'],
+   ['06:43','19019 Bandra–Haridwar Exp from Vadodara','A full day on the train through Ratlam, Kota and Mathura: cards, music, window views. Carry food; the pantry is basic.','rajdhani'],
+   ['02:35','Pass through Delhi (Nizamuddin) at night','Stay asleep; the train carries on to Haridwar.'],
+  ]},
+ haridwarDay: { place:'Haridwar', night:'Haridwar, near Har Ki Pauri', title:'Arrive Haridwar: temples and the Ganga Aarti',
+  stops:[
+   ['07:50','Reach Haridwar station','A 10-minute auto ride to Har Ki Pauri. Check in and sleep a couple of hours.','haridwar-station'],
+   ['11:00','Mansa Devi temple by ropeway','A cable car up the hill with views over Haridwar and the Ganga.','mansadevi'],
+   ['13:30','Lunch and a walk around the bazaar','Moti Bazaar: bangles, rudraksha, sweets.'],
+   ['18:00','Ganga Aarti at Har Ki Pauri','Reach by 17:30 for a good spot.','harkipauri-aarti'],
+   ['20:00','The ghats at night','The clock tower lit up on the river.','harkipauri-night'],
+  ]},
+ rishikesh: { place:'Rishikesh', night:'Rishikesh (Tapovan / Laxman Jhula side)', title:'Rishikesh: bridges, the Beatles and a waterfall',
+  stops:[
+   ['05:30','Kunjapuri sunrise (optional)','About an hour\'s drive up, then a short walk. The sun comes up over the Himalayan range.','kunjapuri'],
+   ['09:30','Ram Jhula and Parmarth Niketan','Walk the suspension bridge. Monkeys, cows, and the Shiva statue on the ghat.','ramjhula'],
+   ['11:00','Beatles Ashram','The abandoned ashram where the Beatles stayed in 1968. Graffiti halls and meditation pods.','beatles-ashram'],
+   ['13:00','Café lunch at Laxman Jhula','Cafés with a view over the Ganga.','laxmanjhula'],
+   ['14:30','Neer Garh waterfall','About 1.5 km uphill on a forest path. Easy, with steps and pools.','neergarh'],
+   ['18:00','Ganga Aarti at Triveni Ghat or Parmarth','Calmer than Haridwar, with fire and music right on the water.','triveni-aarti'],
+  ]},
+ hariRish: { place:'Haridwar → Rishikesh', night:'Rishikesh', title:'Haridwar in the morning, Rishikesh by evening',
+  stops:[
+   ['07:50','Reach Haridwar','Chai, then straight to Har Ki Pauri.','haridwar-station'],
+   ['09:00','Har Ki Pauri in daylight and Mansa Devi ropeway','The famous ghat, then a cable car up to the temple.','mansadevi'],
+   ['13:00','Haridwar → Rishikesh','A 45–60 minute drive. Check in near Laxman Jhula.'],
+   ['14:30','Ram Jhula, Parmarth, Beatles Ashram','Bridges, ghats and the graffiti ashram.','beatles-ashram'],
+   ['18:00','Ganga Aarti at Triveni Ghat','Fire and music on the river.','triveni-aarti'],
+  ]},
+ trek1: { place:'Rishikesh → Devprayag → Rudraprayag → Sari village', night:'Sari village homestay (≈2,000 m) or Deoria Tal camp', title:'Trek day 1: up into the mountains',
+  trek:true, stops:[
+   ['06:30','Leave Rishikesh in the trek vehicle','The road follows the Ganga gorge.'],
+   ['08:30','Devprayag: where the Ganga is born','The green Bhagirathi meets the muddy Alaknanda and becomes the Ganga. Photo stop.','devprayag'],
+   ['11:30','Rudraprayag confluence','The Alaknanda meets the Mandakini. Lunch on the way.','rudraprayag'],
+   ['13:30','Ukhimath','The winter home of Kedarnath\'s deity, with big mountain views.','ukhimath'],
+   ['15:00','Reach Sari village','A small village with stone houses. Tea, and put on warm layers.'],
+   ['15:30','Walk up to Deoria Tal: 2.5 km, about 1.5 hrs','A forest trail with stone steps, possibly a little snow. Easy pace. (Or do this walk at sunrise tomorrow.)','deoriatal-1'],
+  ]},
+ trek2: { place:'Deoria Tal → Chopta', night:'Chopta camp or homestay (≈2,700 m, -5 °C)', title:'Trek day 2: lake sunrise, then Chopta in the snow',
+  trek:true, stops:[
+   ['06:30','Sunrise at Deoria Tal','Chaukhamba and the Kedarnath range reflect in the lake. This is the money shot.','hero'],
+   ['07:30','Wide view of the peaks','On a clear day you can see the snow range end to end.','deoriatal-peaks'],
+   ['09:00','Walk down to Sari (2.5 km, downhill)','Breakfast at the homestay.'],
+   ['11:00','Drive Sari → Chopta (about 1.5 hrs)','Pine and rhododendron forest, getting snowier as we climb.','chopta-snow'],
+   ['13:00','Chopta: lunch and snow play','The meadows ("mini Switzerland") with snow peaks all around.','chopta-peak'],
+   ['18:00','Bonfire and an early night','Very cold, so wear all your layers. Very little phone network.','chopta'],
+  ]},
+ trek3: { place:'Chopta → Tungnath (→ Chandrashila) → drive down', night:'Rishikesh or Haridwar (late arrival)', title:'Trek day 3: the snow trail to Tungnath',
+  trek:true, stops:[
+   ['06:00','Start up the Tungnath trail: 3.5 km, 2.5–3 hrs','A stone-paved path. In late December, expect anything from patches to 1–2 ft of snow on a clear track.','tungnath-snow-path'],
+   ['08:00','Snowy slopes and Himalayan views','Kedarnath, Chaukhamba and Nanda Devi in view as we climb.','tungnath-winter-approach'],
+   ['09:00','Tungnath temple (3,680 m)','The world\'s highest Shiva temple. It\'s closed for winter (the deity moves to Ukhimath), but you can walk right up to it.','tungnath-in-winter'],
+   ['09:45','Chandrashila summit (optional, +1.5 km)','A 360° view of the range. Only if the guide says it\'s safe; skip it if it\'s icy.','chandrashila'],
+   ['12:00','Back down at Chopta','Hot lunch.','tungnath-snow-hill'],
+   ['13:00','Drive back to Rishikesh / Haridwar (7–8 hrs)','Sleep in the car. Reach by about 21:00.'],
+  ]},
+ backHW: { place:'Haridwar → on the train', night:'On the train (2AC)', title:'Heading home',
+  stops:[
+   ['08:00','Slow morning','Last Ganga visit, shopping, breakfast at the ghats.','harkipauri-aarti'],
+   ['13:30','19020 Haridwar → Vadodara','An overnight train via Delhi, Kota and Ratlam.','haridwar-station'],
+  ]},
+ home: { place:'Vadodara → Ahmedabad', night:'Home 🏠', title:'Home',
+  stops:[
+   ['14:25','Reach Vadodara',''],
+   ['16:00','Back in Ahmedabad','With a phone full of snow photos.'],
+  ]},
+};
+const PLANS = {
+ A:{ start:'2026-12-18', days:['outA','delhiHaridwar','rishikesh','trek1','trek2','trek3','backHW','home'],
+   summary:'<b>Option A: leave Fri 18 Dec night, home Fri 25 Dec.</b> Uses the fastest train to Delhi (Tejas Rajdhani, 2AC WL 5), then 5 hrs to Haridwar. You get every sight and the full trek. This is the most expensive option.',
+   go:[['Fri 18 Dec','12953 Tejas Rajdhani','Vadodara 21:54 → Delhi NZM 09:43','₹2,565 · WL 20','₹3,480 · WL 5'],['Sat 19 Dec','Delhi → Haridwar','Train or bus, about 5 hrs','₹300–1,000','']],
+   back:[['Thu 24 Dec','19020 Haridwar → Vadodara','13:30 → 14:25 (25 Dec)','₹1,530 · WL 46','₹2,180 · WL 17']],
+   cost:'≈ ₹17,000–19,000' },
+ B:{ start:'2026-12-19', days:['train19019','haridwarDay','rishikesh','trek1','trek2','trek3','backHW','home'],
+   summary:'<b>Option B: leave Sat 19 Dec morning, home Sat 26 Dec.</b> One direct train from Vadodara to Haridwar (2AC WL 6) with no change in Delhi. It\'s cheaper, with a full Haridwar day, a full Rishikesh day and the full trek. <b>This is our pick.</b>',
+   go:[['Sat 19 Dec','19019 Bandra–Haridwar Exp','Vadodara 06:43 → Haridwar 07:50 (20 Dec)','≈₹1,530 · WL 15','≈₹2,180 · WL 6']],
+   back:[['Fri 25 Dec','19020 Haridwar → Vadodara','13:30 → 14:25 (26 Dec)','₹1,530 · WL 33','₹2,180 · WL 13']],
+   cost:'≈ ₹15,500–17,500' },
+ C:{ start:'2026-12-20', days:['train19019','hariRish','trek1','trek2','trek3','backHW','home'],
+   summary:'<b>Option C: leave Sun 20 Dec morning, home Sat 26 Dec.</b> The same direct train with the <b>best waitlist (2AC WL 3)</b>. Haridwar and Rishikesh are squeezed into one day, but the full 3-day trek stays.',
+   go:[['Sun 20 Dec','19019 Bandra–Haridwar Exp','Vadodara 06:43 → Haridwar 07:50 (21 Dec)','≈₹1,530 · WL 14','≈₹2,180 · WL 3']],
+   back:[['Fri 25 Dec','19020 Haridwar → Vadodara','13:30 → 14:25 (26 Dec)','₹1,530 · WL 33','₹2,180 · WL 13']],
+   cost:'≈ ₹14,500–16,500' },
+};
+const fmt = d => d.toLocaleDateString('en-IN',{weekday:'short', day:'numeric', month:'short'});
+function render(key){
+ const p = PLANS[key];
+ document.querySelectorAll('.plan').forEach(b=>b.classList.toggle('on', b.dataset.plan===key));
+ document.getElementById('plan-summary').innerHTML = p.summary + '<br><span class="note">Cost per person in 2AC: <b>'+p.cost+'</b> (trains, the ₹6,000–6,500 trek package, stays and food).</span>';
+ const base = new Date(p.start+'T00:00:00');
+ let h='';
+ p.days.forEach((k,i)=>{
+  const b = BLOCKS[k]; const d = new Date(base); d.setDate(d.getDate()+i);
+  const cover = (b.stops.find(s=>s[3])||[])[3];
+  h += `<article class="day${b.trek?' trek':''}">
+   <div class="dhead">${cover?`<img src="${P(cover)}" alt="" loading="lazy">`:''}<div class="dtxt"><div class="dn">Day ${i+1} · ${fmt(d)}${b.trek?' · 🥾 Trek':''}</div><h3>${b.title}</h3><div class="where">📍 ${b.place}</div></div></div>
+   <ol class="stops">${b.stops.map(s=>`<li>${s[3]?`<img src="${P(s[3])}" alt="" loading="lazy">`:''}<div><span class="t">${s[0]}</span><b>${s[1]}</b>${s[2]?`<p>${s[2]}</p>`:''}</div></li>`).join('')}</ol>
+   <div class="night">🌙 Tonight: ${b.night}</div>
+  </article>`;
+ });
+ document.getElementById('timeline').innerHTML = h;
+ const row = r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td class="num">${r[2]}</td><td class="num">${r[3]}</td><td class="num best">${r[4]}</td></tr>`;
+ const head = '<tr><th>Date</th><th>Train</th><th>Departs → Arrives</th><th>3AC</th><th>2AC</th></tr>';
+ document.getElementById('train-tables').innerHTML = `<h3>Going</h3><div class="tw"><table>${head}${p.go.map(row).join('')}</table></div><h3>Coming back</h3><div class="tw"><table>${head}${p.back.map(row).join('')}</table></div>`;
+ document.querySelectorAll('.chip-dates').forEach(c=>{const e=new Date(base);e.setDate(e.getDate()+p.days.length-1);c.textContent=fmt(base)+' → '+fmt(e);});
+ localStorage.setItem('plan',key);
+}
+document.querySelectorAll('.plan').forEach(b=>b.onclick=()=>{render(b.dataset.plan);});
+render((new URLSearchParams(location.search).get('opt')||'').toUpperCase().match(/^[ABC]$/)?.[0] || localStorage.getItem('plan') || 'B');
+</script>
 
 <section id="cost">
  <h2>Rough cost per person</h2>
  <div class="tw"><table class="cost" style="min-width:0">
   <tr><th>Item</th><th style="text-align:right">2AC plan</th></tr>
-  <tr><td>Train out (Tejas Rajdhani 2AC)</td><td class="num">₹3,480</td></tr>
-  <tr><td>Delhi → Haridwar (train / bus)</td><td class="num">₹300–1,000</td></tr>
+  <tr><td>Train out (Option B: 19019 direct, 2AC)</td><td class="num">≈ ₹2,180</td></tr>
   <tr><td>Haridwar &amp; Rishikesh stay, 2 nights shared</td><td class="num">₹2,000–3,000</td></tr>
   <tr><td>Deoria Tal + Tungnath package (3D/2N, with stay, food and transport)</td><td class="num">₹6,000–6,500</td></tr>
-  <tr><td>Train back (19020 2AC)</td><td class="num">₹2,180</td></tr>
+  <tr><td>Train back (19020, 2AC)</td><td class="num">₹2,180</td></tr>
   <tr><td>Food, autos, entry fees, extras</td><td class="num">₹3,000</td></tr>
-  <tr class="tot"><td>Total</td><td class="num">≈ ₹17,000–19,000</td></tr>
+  <tr class="tot"><td>Total (Option B)</td><td class="num">≈ ₹15,500–17,500</td></tr>
  </table></div>
- <p style="color:var(--muted);font-size:.9rem">In 3AC it's about ₹2,500 less. These are estimates; package prices are listed + 5% GST.</p>
+ <p style="color:var(--muted);font-size:.9rem">Option A (via Delhi on the Tejas Rajdhani) is about ₹2,000 more; Option C is about ₹1,000 less (one fewer hotel night). In 3AC it's about ₹1,300 less. These are estimates; package prices are listed + 5% GST.</p>
 </section>
 
 <section id="book">
@@ -223,7 +375,7 @@ footer a{color:var(--muted)}
   <tr><td><a href="https://himtrek.co.in/activity/deoria-tal-trek">Himtrek</a></td><td>Deoria Tal trek</td><td class="num">₹9,649 + GST</td><td>Pricier</td></tr>
   <tr><td><a href="https://nomadicworld.co.in/tour/nagtibba-trek/">Nomadic World</a></td><td>Nag Tibba, 19–21 Dec batch</td><td class="num">₹3,500</td><td>Backup only</td></tr>
  </table></div>
- <div class="callout"><b>Ask the operator:</b> (1) Can we start from Rishikesh on Mon 21 Dec? (2) Is the Chopta road open, and how much snow is on the Tungnath trail? (3) Are tents or rooms heated, and are sleeping bags rated to -10 °C? (4) What's the cancellation / refund policy if they call the trek off for snow?</div>
+ <div class="callout"><b>Ask the operator:</b> (1) Can we start from Rishikesh on our trek date (21 Dec for Option A, 22 Dec for B and C)? (2) Is the Chopta road open, and how much snow is on the Tungnath trail? (3) Are tents or rooms heated, and are sleeping bags rated to -10 °C? (4) What's the cancellation / refund policy if they call the trek off for snow?</div>
 
  <h3>Pack for the cold</h3>
  <ul class="tight">
@@ -262,7 +414,7 @@ footer a{color:var(--muted)}
 
 <footer>
  <p>Train availability and fares are from ConfirmTkt (6 Dec 2026) and change daily. Check IRCTC before booking. Trek prices are from operator websites.</p>
- <p><b>Photo credits</b> (Wikimedia Commons): <a href="https://commons.wikimedia.org/wiki/File:Deoria_Tal_Chandrashila_Chaukamba_reflection.jpg">hero</a> by Senthilnath G T, XS. Gtsenthilnath at English Wikipedia (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:DeoriaTal.jpg">deoriatal-1</a> by Ayush Pant (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Himalayan_peak_Kedarnath_,Chaukhamaba_and_others_from_Deoria_Tal.jpg">deoriatal-peaks</a> by Sumita Roy Dutta (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Approaching_Tungnath_on_a_winter_morning.JPG">tungnath-winter-approach</a> by Vvnataraj (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Snow_covered_path_to_Tungnath.JPG">tungnath-snow-path</a> by Vvnataraj (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Tungnath_in_winter.JPG">tungnath-in-winter</a> by Vvnataraj (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Beautiful_hill_full_with_snow_from_Tungnath_trek.jpg">tungnath-snow-hill</a> by Rahul upreti (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Chopta_Snow.jpg">chopta-snow</a> by Vaibhav78545 (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Mighty_snow_peak,_Chopta,_Uttarakhand.jpg">chopta-peak</a> by Ssteaj (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Chandrashila_4.jpg">chandrashila</a> by Vjupadhyay24 (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Nag_Tibba_01.jpg">nagtibba-1</a> by Bhuwan Mahajan (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Nag_Tibba_03.jpg">nagtibba-3</a> by Bhuwan Mahajan (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Kedarkantha_Hill,_Uttarakhand.jpg">kedarkantha</a> by Sachinbauriyan (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Aarti_at_Har_ki_Pauri_on_Explore.jpg">harkipauri-aarti</a> by Ramesh Lalwani (CC BY 2.0); <a href="https://commons.wikimedia.org/wiki/File:Har_Ki_Pauri_during_night_after_Ganga_Arati_05.jpg">harkipauri-night</a> by Pinakpani (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Laxman_Jhula_Bridge.jpg">laxmanjhula</a> by Dey.sandip (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Ram_Jhula_footbridge_-_Rishikesh.jpg">ramjhula</a> by Paradise Chronicle (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Kunjapuri_Temple,_Rishikesh,_Uttarakhand,_India_(15110748073).jpg">kunjapuri</a> by Travel &amp; Shit from Brighton, UK (CC BY-SA 2.0).</p>
+ <p><b>Photo credits</b> (Wikimedia Commons): <a href="https://commons.wikimedia.org/wiki/File:Deoria_Tal_Chandrashila_Chaukamba_reflection.jpg">hero</a> by Senthilnath G T, XS. Gtsenthilnath at English Wikipedia (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:DeoriaTal.jpg">deoriatal-1</a> by Ayush Pant (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Himalayan_peak_Kedarnath_,Chaukhamaba_and_others_from_Deoria_Tal.jpg">deoriatal-peaks</a> by Sumita Roy Dutta (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Approaching_Tungnath_on_a_winter_morning.JPG">tungnath-winter-approach</a> by Vvnataraj (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Snow_covered_path_to_Tungnath.JPG">tungnath-snow-path</a> by Vvnataraj (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Tungnath_in_winter.JPG">tungnath-in-winter</a> by Vvnataraj (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Beautiful_hill_full_with_snow_from_Tungnath_trek.jpg">tungnath-snow-hill</a> by Rahul upreti (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Chopta_Snow.jpg">chopta-snow</a> by Vaibhav78545 (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Mighty_snow_peak,_Chopta,_Uttarakhand.jpg">chopta-peak</a> by Ssteaj (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Chandrashila_4.jpg">chandrashila</a> by Vjupadhyay24 (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Nag_Tibba_01.jpg">nagtibba-1</a> by Bhuwan Mahajan (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Nag_Tibba_03.jpg">nagtibba-3</a> by Bhuwan Mahajan (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Kedarkantha_Hill,_Uttarakhand.jpg">kedarkantha</a> by Sachinbauriyan (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Aarti_at_Har_ki_Pauri_on_Explore.jpg">harkipauri-aarti</a> by Ramesh Lalwani (CC BY 2.0); <a href="https://commons.wikimedia.org/wiki/File:Har_Ki_Pauri_during_night_after_Ganga_Arati_05.jpg">harkipauri-night</a> by Pinakpani (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Laxman_Jhula_Bridge.jpg">laxmanjhula</a> by Dey.sandip (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Ram_Jhula_footbridge_-_Rishikesh.jpg">ramjhula</a> by Paradise Chronicle (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Kunjapuri_Temple,_Rishikesh,_Uttarakhand,_India_(15110748073).jpg">kunjapuri</a> by Travel &amp; Shit from Brighton, UK (CC BY-SA 2.0); <a href="https://commons.wikimedia.org/wiki/File:Devprayag_Confluence_Oct_2019.jpg">devprayag</a> by Ashishjalan8 (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Beatles_Ashram_01.jpg">beatles-ashram</a> by Athulvis (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Ganga_Arti_At_Triveni_Ghat_In_Rishikesh.jpg">triveni-aarti</a> by Bhuvi Uniyal (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Neer_Garh_Waterfall.jpg">neergarh</a> by Wittystef (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Mansa_Devi_Temple,_Haridwar_08.jpg">mansadevi</a> by Antoine Taveneaux (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Rudraprayag_-_Confluence_of_Alaknanda_and_Mandakini.JPG">rudraprayag</a> by Vvnataraj (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Ukhimath.jpg">ukhimath</a> by Vvnataraj (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:River_ghat_(of_River_Ganges)_at_the_Parmarth_Niketan,_in_Rishikesh,_Uttarakhand.jpg">parmarth</a> by Billjones94 (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Chopta,_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg">chopta</a> by Alok (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:Haridwar_Railway_Station.jpg">haridwar-station</a> by Ravi Dwivedi (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Dibrugarh_Rajdhani_Express_in_New_Delhi.jpg">rajdhani</a> by Ravi Dwivedi (CC BY-SA 4.0).</p>
 </footer>
 </body>
 </html>
