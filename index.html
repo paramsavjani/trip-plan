@@ -69,6 +69,8 @@ section{padding:72px 0 8px}
 .climb .wrap{display:grid;gap:8px}
 .climb p{margin:0;font-size:.92rem;opacity:.8;max-width:44em}
 .climb svg{width:100%;height:auto;display:block;overflow:visible}
+.climb-scroll{overflow-x:auto;padding:14px 4px 6px;margin:0 -4px;scrollbar-width:thin}
+@media(max-width:760px){.climb-scroll svg{min-width:720px}.climb-scroll::after{content:"Swipe to see the whole trip";display:block;font-size:.75rem;opacity:.6;margin-top:4px;position:sticky;left:0}}
 .climb .opt-note{font-size:1rem;opacity:1}
 .climb .opt-note b{color:var(--board)}
 
@@ -238,7 +240,7 @@ footer a{color:#dfe8ee}
 
 <div class="climb"><div class="wrap">
  <p class="opt-note" id="opt-note"></p>
- <svg id="profile" viewBox="0 0 1000 200" role="img" aria-label="Altitude profile of the trip"></svg>
+ <div class="climb-scroll"><svg id="profile" viewBox="0 0 1000 200" role="img" aria-label="Altitude profile of the trip"></svg></div>
  <p>How high we sleep and walk each day. Rishikesh is at 372 m; Tungnath is ten times higher.</p>
 </div></div>
 
