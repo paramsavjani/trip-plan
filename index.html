@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Rishikesh and the Tungnath snow trail · Dec 2026</title>
+<title>Rishikesh and the Tungnath snow trail · 26 Dec – 2 Jan</title>
 <meta name="description" content="Our December trip: Haridwar, Rishikesh, Deoria Tal and the snow trail to Tungnath. Day-by-day plan, trains, costs and photos.">
 <meta property="og:title" content="Rishikesh and the Tungnath snow trail">
-<meta property="og:description" content="Day-by-day plan with photos, trains, costs. Pick our start date: 18, 19 or 20 Dec.">
+<meta property="og:description" content="26 Dec to 2 Jan. Day-by-day plan with photos, trains, costs and a snow packing list.">
 <meta property="og:image" content="https://trip.paramsavjani.in/photos/tungnath-in-winter.jpg">
 <meta name="theme-color" content="#10293A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -62,7 +62,7 @@ section{padding:72px 0 8px}
 .bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .bar nav a{font-size:.86rem;font-weight:600;color:var(--ink-2);text-decoration:none;padding:8px 10px;border-radius:8px;white-space:nowrap}
 .bar nav a:hover{background:var(--ice);color:var(--night)}
-@media(max-width:760px){.bar nav{display:none}.bar .wrap{justify-content:center}.seg{width:100%}.seg button{flex:1;padding:12px 6px;min-height:44px}.ops b a{display:inline-block;padding:10px 0;margin:-10px 0}.board .alt{font-size:.78rem}.board small{font-size:.75rem}}
+@media(max-width:760px){.bar .wrap{padding-left:8px;padding-right:8px}.bar nav a{padding:12px 10px}.ops b a{display:inline-block;padding:10px 0;margin:-10px 0}.board .alt{font-size:.78rem}.board small{font-size:.75rem}}
 
 /* climb profile */
 .climb{background:var(--night);color:#fff;padding:26px 0 30px}
@@ -177,6 +177,41 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--night-2);padding
 .ask ol{margin:0;padding-left:1.2em}.ask li{margin:4px 0}
 .pack{columns:2 260px;gap:30px;padding-left:1.1em;color:var(--ink-2)}.pack li{margin:0 0 8px}
 
+/* packing */
+.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.layers div{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:14px}
+.layers b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--night);color:#fff;display:grid;place-items:center;font-size:.95rem}
+.layers span{font-size:.93rem;color:var(--ink-2);line-height:1.45}.layers strong{color:var(--ink)}
+.kitsum{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:22px;padding:16px 18px;background:var(--night);color:#fff;border-radius:var(--r-lg)}
+.kitsum b{display:block;font-size:1.5rem;font-variation-settings:"wdth" 115;color:var(--board)}
+.kitsum span{font-size:.85rem;opacity:.85;display:block;max-width:22ch}
+.kitkey{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 0}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;padding:3px 8px;border-radius:6px;line-height:1.3}
+.tag.buy{background:#E3F0E9;color:var(--pine)}.tag.rent{background:#FBF0C9;color:#7A5A00}.tag.have{background:var(--ice);color:var(--night-2)}.tag.opt{background:#EEF0F2;color:#5B6873}.tag.ggn{background:#F6E3DF;color:#9A3A2F}
+.kith{font-size:1.25rem;color:var(--night);margin:34px 0 0}
+.kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:14px}
+.item{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;display:flex;flex-direction:column}
+.item>a.pic{display:block;background:#fff;aspect-ratio:1;padding:10px;border-bottom:1px solid var(--line)}
+.item>a.pic img{width:100%;height:100%;object-fit:contain;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.item>a.pic:hover img{transform:scale(1.05)}}
+.item .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.item .tags{display:flex;flex-wrap:wrap;gap:4px}
+.item h4{margin:0;font-size:1.02rem;line-height:1.25;font-weight:750}
+.item p{margin:0;font-size:.88rem;color:var(--ink-2);line-height:1.45;flex:1}
+.item .buyrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:4px}
+.item .price{font-weight:800;font-variant-numeric:tabular-nums;font-size:1.05rem;margin-right:auto}
+.item .price small{font-weight:500;color:var(--mist);font-size:.75rem}
+.item .lk{font-size:.8rem;font-weight:700;text-decoration:none;padding:7px 10px;border-radius:8px;background:var(--night);color:#fff;white-space:nowrap}
+.item .lk.az{background:var(--ice);color:var(--night)}
+.item .lk:hover{filter:brightness(1.15)}
+@media(max-width:600px){
+ .layers{grid-template-columns:1fr}
+ .kit{grid-template-columns:1fr;gap:10px}
+ .item{display:grid;grid-template-columns:116px 1fr}
+ .item>a.pic{aspect-ratio:auto;height:100%;border-bottom:0;border-right:1px solid var(--line);padding:6px}
+ .item .lk{padding:9px 10px}
+}
+
 /* gallery */
 .gal-group{margin-top:34px}
 .gal-group h3{font-size:1.25rem;color:var(--night);margin-bottom:12px;display:flex;align-items:center;gap:12px}
@@ -221,21 +256,16 @@ footer a{color:#dfe8ee}
   <h1>Ganga aarti to the snow line</h1>
   <p>A week for the group in the Garhwal Himalaya: Haridwar and Rishikesh first, then an easy three-day trek to Deoria Tal and up the snow-covered path to Tungnath.</p>
   <div class="facts">
-   <div><b id="f-dates">19 → 26 Dec</b><span>pick our start date below</span></div>
+   <div><b id="f-dates">26 Dec → 2 Jan</b><span>Vadodara to Delhi</span></div>
    <div><b>≈ 5 km</b><span>max walking a day</span></div>
-   <div><b>3AC / 2AC</b><span>trains only</span></div>
-   <div><b id="f-cost">₹15.5–17.5k</b><span>per person, 2AC</span></div>
+   <div><b>2AC booked</b><span>19019, Sat 26 Dec</span></div>
+   <div><b id="f-cost">₹15.5–17.5k</b><span>per person, plus gear</span></div>
   </div>
  </div>
 </header>
 
 <div class="bar"><div class="wrap">
- <div class="seg" role="group" aria-label="Start date option">
-  <button data-plan="A" aria-pressed="false">Fri 18 night</button>
-  <button data-plan="B" aria-pressed="true">Sat 19</button>
-  <button data-plan="C" aria-pressed="false">Sun 20</button>
- </div>
- <nav aria-label="Sections"><a href="#snow">Snow</a><a href="#plan">Day by day</a><a href="#trains">Trains</a><a href="#treks">Treks</a><a href="#cost">Cost</a><a href="#photos">Photos</a></nav>
+ <nav aria-label="Sections"><a href="#snow">Snow</a><a href="#plan">Day by day</a><a href="#trains">Trains</a><a href="#treks">Treks</a><a href="#cost">Cost</a><a href="#pack">What to pack</a><a href="#photos">Photos</a></nav>
 </div></div>
 
 <div class="climb"><div class="wrap">
@@ -253,7 +283,7 @@ footer a{color:#dfe8ee}
   <button class="ph" data-k="chopta-snow" data-set="snow"></button>
  </div>
  <div class="verdict">
-  <div><h3>What we'll likely get</h3><p>Anything from patchy snow to about 1–2 ft on the Tungnath path, depending on recent snowfall. It isn't guaranteed this early in the season.</p></div>
+  <div><h3>What we'll likely get</h3><p>Anything from patchy snow to about 1–2 ft on the Tungnath path, depending on recent snowfall. By the last week of December snow is likely, but not guaranteed.</p></div>
   <div><h3>The safety rule</h3><p>After a heavy fresh fall, the Chopta road closes for a day or two and guides don't take groups up. Then we stay low and do Rishikesh and the waterfalls instead.</p></div>
   <div class="warn"><h3>What we're not doing</h3><p>Kedarkantha and other deep-snow treks: 5–6 days with long days in thick snow.</p></div>
  </div>
@@ -261,17 +291,18 @@ footer a{color:#dfe8ee}
 
 <section id="plan"><div class="wrap">
  <h2>Day by day</h2>
- <p class="lede">Times are rough. Tap any photo to open it full screen and zoom. Switch the start date in the bar at the top and every date updates.</p>
+ <p class="lede">Times are rough. Tap any photo to open it full screen and zoom.</p>
  <div class="tl" id="timeline"></div>
 </div></section>
 
 <section id="trains"><div class="wrap">
  <h2>Trains</h2>
- <p class="lede">For the start date you picked. Checked on ConfirmTkt on 6 Dec 2026. Everything is waitlisted, and lower WL numbers are better. Book early and keep Tatkal as a backup: it opens the day before travel, at 10:00 for AC.</p>
- <h3 class="trh">Going</h3><div class="trains" id="t-go"></div>
- <h3 class="trh">Coming back</h3><div class="trains" id="t-back"></div>
- <details class="more"><summary>Every other train we checked</summary><div class="trains" id="t-other"></div>
-  <p class="capline">There's no direct Haridwar → Vadodara train on 26 Dec, so every option comes back on the 24th or 25th.</p></details>
+ <p class="lede">The train out is booked. The rest was checked on ConfirmTkt on 7 Dec 2026; lower WL numbers are better. Tatkal opens the day before travel, at 10:00 for AC.</p>
+ <h3 class="trh">Going (booked)</h3><div class="trains" id="t-go"></div>
+ <p class="capline">Coming from Porbandar? Take an overnight bus on the 25th: Yadunandan Travels 16:30 → Vadodara 04:30 (₹700), or Prabhat Travels 16:00 → 03:00 (₹700). The night train arrives too late.</p>
+ <h3 class="trh">Haridwar → Delhi (seats free now)</h3><div class="trains" id="t-back"></div>
+ <h3 class="trh">Delhi → Ahmedabad, for everyone going home</h3><div class="trains" id="t-other"></div>
+ <p class="capline">All of these arrive in time to rest before Monday 4 Jan. The 3 Jan Yoga Express has the shortest waitlist.</p>
 </div></section>
 
 <section id="treks"><div class="wrap">
@@ -320,20 +351,40 @@ footer a{color:#dfe8ee}
  <div class="ask">
   <h3>Ask the operator before paying</h3>
   <ol>
-   <li>Can we start from Rishikesh on <span id="trek-date">22 Dec</span>?</li>
+   <li>Can we start from Rishikesh on <span id="trek-date">29 Dec</span>? It's New Year week, so book early.</li>
    <li>Is the Chopta road open right now, and how much snow is on the Tungnath trail?</li>
    <li>Are the rooms or tents heated, and are the sleeping bags rated to -10 °C?</li>
+   <li>Do they rent microspikes, gaiters and trek shoes, and at what price?</li>
    <li>What's the refund if they cancel because of snow?</li>
   </ol>
  </div>
- <h3 style="font-size:1.15rem;margin:30px 0 10px">Pack for -10 °C nights</h3>
+ <p class="capline" style="margin-top:22px">Gear isn't in this total. See <a href="#pack">what to pack</a>: about ₹6–10k if you're buying from scratch, and most of it is what you'll wear in Gurgaon all January anyway.</p>
+</div></section>
+
+<section id="pack"><div class="wrap">
+ <h2>What to pack</h2>
+ <p class="lede">Chopta drops to about -10 °C at night, and the Tungnath path has snow. You have two jackets, thick sweaters and hoodies, but nothing waterproof and nothing for the head, hands or feet. Here's what to add. Photos and prices from Decathlon (checked 7 Dec), with an Amazon search to compare.</p>
+ <div class="layers">
+  <div><b>1</b><span><strong>Thermals</strong> against the skin. Keep the warmth in.</span></div>
+  <div><b>2</b><span><strong>Your thick sweater</strong> or a fleece. Traps the warm air.</span></div>
+  <div><b>3</b><span><strong>A padded waterproof jacket</strong>. Keeps the wind and wet snow out.</span></div>
+ </div>
+ <div class="kitsum">
+  <div><b>≈ ₹9.6k</b><span>Everything marked Buy, the full version</span></div>
+  <div><b>≈ ₹5.7k</b><span>Cheaper: one thermal set and the puffer instead of the waterproof jacket</span></div>
+  <div><b>+ ₹3k</b><span>If you buy snow shoes instead of renting</span></div>
+ </div>
+ <p class="kitkey"><span class="tag buy">Buy</span><span class="tag rent">Rent at Chopta</span><span class="tag have">You have it</span><span class="tag opt">Optional</span><span class="tag ggn">Wear in Gurgaon too</span></p>
+ <div id="kit"></div>
+ <h3 class="kith">Small things</h3>
  <ul class="pack">
-  <li>Thermals (top and bottom), a fleece, and a down or padded jacket.</li>
-  <li>Trekking shoes with grip. Rent microspikes or gaiters in Chopta if there's snow.</li>
-  <li>Woollen cap, gloves, 2–3 pairs of woollen socks.</li>
-  <li>Sunglasses and sunscreen: snow glare is strong.</li>
-  <li>A power bank. There's little electricity or network at Chopta and Deoria Tal.</li>
+  <li>Sunscreen SPF 50 and lip balm. Snow sunburn is real at 3,600 m.</li>
+  <li>Cold cream. The dry cold cracks skin.</li>
+  <li>A power bank. There's little electricity or network at Chopta and Deoria Tal, and cold drains batteries fast.</li>
+  <li>Medicines: paracetamol, ORS, band-aids, and motion-sickness tablets for the 7-hour mountain drive.</li>
+  <li>Plastic bags for wet socks and gloves.</li>
   <li>Cash. There are no ATMs past Ukhimath.</li>
+  <li>ID card. Hotels and the trek permit need it.</li>
  </ul>
 </div></section>
 
@@ -382,8 +433,8 @@ const BLOCKS = {
          ['18:00','Ganga Aarti at Har Ki Pauri','Hundreds of lamps on the river. Reach by 17:30 to get a step to sit on.','harkipauri-aarti'],
          ['20:00','The ghats at night','The clock tower lit up. Street food: kachori, aloo puri, rabri.','harkipauri-night']]},
  train19019:{ board:B('वडोदरा','VADODARA',35), cover:'rajdhani', title:'One long, lazy train day', where:'Vadodara → Haridwar on the direct train', night:'On the train, 2AC',
-  stops:[['05:30','Leave Ahmedabad','Reach Vadodara by 06:30.'],
-         ['06:43','19019 Bandra–Haridwar Express','A whole day through Ratlam, Kota and Mathura: cards, music, window views. Carry food; the pantry is basic.','rajdhani'],
+  stops:[['04:30','Reach Vadodara','Overnight bus from Porbandar, or 1.5 hrs by car from Ahmedabad. Chai at the station.'],
+         ['06:43','19019 Bandra–Haridwar Express, 2AC (booked)','A whole day through Ratlam, Kota and Mathura: cards, music, window views. Carry food; the pantry is basic.','rajdhani'],
          ['02:35','Through Delhi while we sleep','The train carries on to Haridwar.']]},
  haridwarDay:{ board:B('हरिद्वार','HARIDWAR',314), cover:'harkipauri-aarti', title:'Haridwar: temples and the Ganga Aarti', where:'Haridwar', night:'Haridwar, near Har Ki Pauri',
   stops:[['07:50','Reach Haridwar Junction','A 10-minute auto ride to Har Ki Pauri. Check in and sleep a couple of hours.','haridwar-station'],
@@ -418,63 +469,60 @@ const BLOCKS = {
          ['11:00','Drive to Chopta, about 1.5 hrs','Pine and rhododendron forest, getting snowier as we climb.','chopta-snow'],
          ['13:00','Chopta: lunch and snow play','Open meadows with snow peaks all around.','chopta-peak'],
          ['18:00','Bonfire and an early night','Wear every layer. Very little phone network.','chopta']]},
- trek3:{ trek:true, board:B('तुंगनाथ','TUNGNATH',3680), cover:'tungnath-in-winter', title:'The snow trail to Tungnath', where:'Chopta → Tungnath (→ Chandrashila) → drive down', night:'Rishikesh or Haridwar, arriving late',
+ trek3:{ trek:true, board:B('तुंगनाथ','TUNGNATH',3680), cover:'tungnath-in-winter', title:'The snow trail to Tungnath', where:'Chopta → Tungnath (→ Chandrashila) → drive down', night:'Rishikesh, New Year\'s Eve',
   stops:[['06:00','Start up the Tungnath path: 3.5 km, 2.5–3 hrs','Stone-paved all the way. In late December, expect patches to 1–2 ft of snow on a clear track.','tungnath-snow-path'],
          ['08:00','Snow slopes and the big peaks','Kedarnath, Chaukhamba and Nanda Devi as we climb.','tungnath-winter-approach'],
          ['09:00','Tungnath temple, 3,680 m','The highest Shiva temple in the world. Closed for winter, but you can walk right up to it.','tungnath-in-winter'],
          ['09:45','Chandrashila summit (optional)','+1.5 km for a 360° view. Only if the guide says it\'s safe.','chandrashila'],
          ['12:00','Back down at Chopta','Hot lunch.','tungnath-snow-hill'],
-         ['13:00','Drive back down, 7–8 hrs','Sleep in the car. Reach Rishikesh or Haridwar around 21:00.']]},
+         ['13:00','Drive back down, 7–8 hrs','Sleep in the car. Reach Rishikesh around 21:00, in time to see the new year in by the Ganga.']]},
  backHW:{ board:B('हरिद्वार','HARIDWAR',314), cover:'harkipauri-night', title:'Heading home', where:'Haridwar → overnight train', night:'On the train, 2AC',
   stops:[['08:00','A slow last morning','One more look at the Ganga, shopping, breakfast at the ghats.','harkipauri-aarti'],
          ['13:30','19020 Haridwar → Vadodara','Overnight via Delhi, Kota and Ratlam.','haridwar-station']]},
+ newyear:{ board:B('हरिद्वार','HARIDWAR',314), cover:'parmarth', title:'New Year\'s Day, slow and easy', where:'Rishikesh → Haridwar', night:'Haridwar, near the station for the early train',
+  stops:[['09:30','Late breakfast at Laxman Jhula','Cafés over the river, last shopping.','laxmanjhula'],
+         ['12:00','Parmarth Niketan ghat','Sit by the Ganga and rest your legs.','parmarth'],
+         ['15:30','Move to Haridwar','45–60 minutes by cab or bus.'],
+         ['18:00','One last Ganga Aarti at Har Ki Pauri','','harkipauri-night']]},
+ toDelhi:{ board:B('नई दिल्ली','NEW DELHI',216), cover:null, title:'Delhi, and the group splits', where:'Haridwar → New Delhi', night:'Gurgaon for Param, the train home for everyone else',
+  stops:[['06:29','12056 Jan Shatabdi to New Delhi','Chair car, ₹495. 107 seats free when checked. Or Kalinga Utkal at 06:54 to Nizamuddin (3AC ₹520).','haridwar-station'],
+         ['11:05','Reach New Delhi','Param goes to Gurgaon to rest before joining work on Monday 4 Jan.'],
+         ['22:25','Everyone else: 19032 Yoga Express home','Old Delhi → Sabarmati 15:20 next day. Or rest in Delhi and take it on the 3rd, which has a shorter waitlist.']]},
  home:{ board:B('अहमदाबाद','AHMEDABAD',53), cover:null, title:'Home', where:'Vadodara → Ahmedabad', night:'Home',
   stops:[['14:25','Reach Vadodara',''],['16:00','Back in Ahmedabad','With a phone full of snow photos.']]},
 };
 const PLANS = {
- A:{ start:'2026-12-18', label:'Leave Fri 18 Dec night via Delhi, home Fri 25 Dec', days:['outA','delhiHaridwar','rishikesh','trek1','trek2','trek3','backHW','home'], trekDate:'21 Dec', cost:'₹17–19k',
-   why:'The fastest train to Delhi (Tejas Rajdhani, 2AC WL 5), then 5 hours to Haridwar. You get everything, but it\'s the most expensive option.',
-   go:[['Fri 18 Dec','12953 Tejas Rajdhani','Vadodara 21:54 → Delhi NZM 09:43','₹2,565','WL 20','₹3,480','WL 5'],['Sat 19 Dec','Delhi → Haridwar','Train or bus, about 5 hrs','₹300–1,000','','','']],
-   back:[['Thu 24 Dec','19020 Haridwar → Vadodara','13:30 → 14:25 next day','₹1,530','WL 46','₹2,180','WL 17']],
-   ledger:[['Train out, Tejas Rajdhani 2AC','₹3,480'],['Delhi → Haridwar','₹300–1,000'],['Hotels, 3 nights shared','₹3,000–4,500'],['Trek package, 3 days','₹6,000–6,500'],['Train back, 19020 2AC','₹2,180'],['Food, autos, extras','₹2,500–3,000']] },
- B:{ start:'2026-12-19', label:'Leave Sat 19 Dec morning on the direct train, home Sat 26 Dec', days:['train19019','haridwarDay','rishikesh','trek1','trek2','trek3','backHW','home'], trekDate:'22 Dec', cost:'₹15.5–17.5k',
-   why:'One direct train to Haridwar (2AC WL 6) with no change in Delhi. It\'s cheaper and gives a full day each in Haridwar and Rishikesh. Our pick.',
-   go:[['Sat 19 Dec','19019 Bandra–Haridwar Exp','Vadodara 06:43 → Haridwar 07:50 next day','≈₹1,530','WL 15','≈₹2,180','WL 6']],
-   back:[['Fri 25 Dec','19020 Haridwar → Vadodara','13:30 → 14:25 next day','₹1,530','WL 33','₹2,180','WL 13']],
-   ledger:[['Train out, 19019 2AC','≈ ₹2,180'],['Hotels, 3 nights shared','₹3,000–4,500'],['Trek package, 3 days','₹6,000–6,500'],['Train back, 19020 2AC','₹2,180'],['Food, autos, extras','₹2,500–3,000']] },
- C:{ start:'2026-12-20', label:'Leave Sun 20 Dec morning on the direct train, home Sat 26 Dec', days:['train19019','hariRish','trek1','trek2','trek3','backHW','home'], trekDate:'22 Dec', cost:'₹14.5–16.5k',
-   why:'The same direct train with the best waitlist (2AC WL 3). Haridwar and Rishikesh get one day together; the full trek stays.',
-   go:[['Sun 20 Dec','19019 Bandra–Haridwar Exp','Vadodara 06:43 → Haridwar 07:50 next day','≈₹1,530','WL 14','≈₹2,180','WL 3']],
-   back:[['Fri 25 Dec','19020 Haridwar → Vadodara','13:30 → 14:25 next day','₹1,530','WL 33','₹2,180','WL 13']],
-   ledger:[['Train out, 19019 2AC','≈ ₹2,180'],['Hotels, 2 nights shared','₹2,000–3,000'],['Trek package, 3 days','₹6,000–6,500'],['Train back, 19020 2AC','₹2,180'],['Food, autos, extras','₹2,000–2,500']] },
+ F:{ start:'2026-12-26', label:'Booked: Sat 26 Dec on 19019 from Vadodara, back in Delhi Sat 2 Jan', days:['train19019','haridwarDay','rishikesh','trek1','trek2','trek3','newyear','toDelhi'], trekDate:'29 Dec', cost:'₹17.5–20.5k',
+   why:'Seven days in the hills: Haridwar, Rishikesh, then the Deoria Tal and Tungnath trek from 29 to 31 Dec, with New Year\'s Eve back by the Ganga.',
+   go:[['Sat 26 Dec','19019 Bandra–Haridwar Exp','Vadodara 06:43 → Haridwar 07:50 next day','','','₹2,180','Booked']],
+   back:[['Sat 2 Jan','12056 Jan Shatabdi','Haridwar 06:29 → New Delhi 11:05','₹495','107 free','','','CC'],
+         ['Sat 2 Jan','18478 Kalinga Utkal','Haridwar 06:54 → Nizamuddin 11:45','₹520','28 free','₹725','16 free'],
+         ['Fri 1 Jan','19032 Yoga Express','Haridwar 15:59 → Old Delhi 22:00','₹520','39 free','₹725','34 free'],
+         ['Fri 1 Jan','12018 Shatabdi','Haridwar 18:07 → New Delhi 22:50','₹805','682 free','','','CC']],
+   ledger:[['Train out, 19019 2AC','₹2,180'],['Hotels, 4 nights shared','₹4,000–6,000'],['Trek package, 3 days (New Year week)','₹6,000–7,000'],['Haridwar → Delhi','₹500–725'],['Delhi → Ahmedabad, 2AC','₹1,840'],['Food, autos, extras','₹3,000–3,500']] },
 };
 const OTHER = [
- ['18 Dec','12263 Duronto','Vadodara 18:35 → NZM 07:00','₹2,355','WL 16','₹3,235','WL 7'],
- ['18 Dec','12431 Rajdhani','Vadodara 23:59 → NZM 12:30','₹2,275','WL 23','₹3,155','WL 7'],
- ['18 Dec','12925 Paschim Exp','Vadodara 17:50 → NDLS 10:40','₹1,390','WL 22','₹1,955','Full'],
- ['19 Dec','12431 Rajdhani','Vadodara 23:59 → NZM 12:30','₹2,275','WL 9','₹3,155','WL 4'],
- ['19 Dec','12953 Tejas Rajdhani','Vadodara 21:54 → NZM 09:43','₹2,565','WL 18','₹3,480','WL 8'],
- ['20 Dec','22413 Rajdhani','Vadodara 23:59 → NZM 12:30','₹2,275','WL 7','₹3,155','WL 4'],
- ['20 Dec','12907 Sampark Kranti','Vadodara 22:29 → NZM 10:15','₹1,380','WL 15','₹1,945','WL 6'],
- ['20 Dec','12925 Paschim Exp','Vadodara 17:50 → NDLS 10:40','₹1,390','WL 17','₹1,955','WL 7'],
- ['24 Dec','22918 Haridwar–Bandra SF','Haridwar 17:20 → Vadodara 10:49','₹1,575','WL 88','₹2,230','WL 40'],
- ['24 Dec','19032 Yoga Exp','Haridwar 15:59 → Sabarmati 15:20','₹1,510','WL 54','₹2,155','WL 38'],
- ['24 Dec','12904 Golden Temple','Delhi NZM 04:00 → Vadodara 18:01','₹1,380','WL 37','₹1,945','WL 16'],
+ ['Sun 3 Jan','19032 Yoga Express','Old Delhi 22:25 → Sabarmati 15:20','₹1,295','WL 19','₹1,840','WL 7'],
+ ['Sun 3 Jan','20964 Sabarmati Exp','Old Delhi 06:20 → Sabarmati 21:20','₹1,325','WL 17','₹1,865','WL 13'],
+ ['Sat 2 Jan','19032 Yoga Express','Old Delhi 22:25 → Sabarmati 15:20','₹1,295','WL 41','₹1,840','WL 15'],
+ ['Sat 2 Jan','14311 Ala Hazrat','Old Delhi 11:50 → Chandlodiya 03:35','₹1,280','WL 15','₹1,815','WL 15'],
+ ['Sun 3 Jan','12916 Ashram Exp','Old Delhi 14:55 → Sabarmati 05:45','₹1,325','WL 65','₹1,865','WL 30'],
 ];
 
+const mon = d => d.toLocaleDateString('en-IN',{month:'short'});
 const fmt = d => d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
 const mix = (a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const A=p(a),Bc=p(b);return '#'+A.map((v,i)=>Math.round(v+(Bc[i]-v)*t).toString(16).padStart(2,'0')).join('')};
 const tone = alt => { const t=Math.min(1,Math.log10(Math.max(alt,30)/30)/Math.log10(3700/30)); return t<.5? mix('#E39B1B','#2F5D4E',t*2) : mix('#2F5D4E','#3E7FA8',(t-.5)*2); };
 const toneD = alt => mix(tone(alt),'#10293A',.25);
 const icoMoon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>';
 const fare = (cls,price,wl,best) => price ? `<div class="fare${best?' best':''}${wl==='Full'?' none':''}"><small>${cls}</small><b>${price}</b>${wl?` · ${wl}`:''}</div>` : '<div></div>';
-const trainRow = r => `<div class="tr"><div><div class="d">${r[0]}</div><div class="n">${r[1]}</div></div><div class="route">${r[2]}</div>${fare('3AC',r[3],r[4])}${fare('2AC',r[5],r[6],!!r[6]&&r[6]!=='Full')}</div>`;
+const trainRow = r => `<div class="tr"><div><div class="d">${r[0]}</div><div class="n">${r[1]}</div></div><div class="route">${r[2]}</div>${fare(r[7]||'3AC',r[3],r[4],!r[5]&&/free/.test(r[4]||''))}${fare('2AC',r[5],r[6],!!r[6]&&r[6]!=='Full')}</div>`;
 
 function render(key){
  const p = PLANS[key], base = new Date(p.start+'T00:00:00');
  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.plan===key));
  const end = new Date(base); end.setDate(end.getDate()+p.days.length-1);
- document.getElementById('f-dates').textContent = base.getDate()+' → '+end.getDate()+' Dec';
+ document.getElementById('f-dates').textContent = base.getDate()+' '+mon(base)+' → '+end.getDate()+' '+mon(end);
  document.getElementById('f-cost').textContent = p.cost;
  document.getElementById('opt-note').innerHTML = `<b>${p.label}.</b> ${p.why}`;
  document.getElementById('trek-date').textContent = p.trekDate;
@@ -496,6 +544,7 @@ function render(key){
  // trains
  document.getElementById('t-go').innerHTML = p.go.map(trainRow).join('');
  document.getElementById('t-back').innerHTML = p.back.map(trainRow).join('');
+ document.getElementById('t-other').innerHTML = OTHER.map(trainRow).join('');
  // ledger
  document.getElementById('ledger').innerHTML = p.ledger.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('') + `<tr class="t"><td>Total</td><td>≈ ${p.cost}</td></tr>`;
  profile(p, base);
@@ -514,7 +563,7 @@ function profile(p, base){
   s+=`<circle cx="${x(q.i)}" cy="${y(q.alt)}" r="${hiPt?7:5}" fill="${hiPt?'#F3C316':'#fff'}"/>`;
   s+=`<text x="${x(q.i)}" y="${y(q.alt)-14}" fill="#fff" font-size="15" font-weight="700" text-anchor="${q.i===0?'start':q.i===n-1?'end':'middle'}" font-family="Archivo">${q.alt.toLocaleString('en-IN')} m</text>`;
   const an=q.i===0?'start':q.i===n-1?'end':'middle';
-  s+=`<text x="${x(q.i)}" y="${bot+20}" fill="#fff" font-size="13.5" font-weight="600" text-anchor="${an}" font-family="Archivo">${q.name.toLowerCase().replace(/(^|\s)\w/g,m=>m.toUpperCase())}</text><text x="${x(q.i)}" y="${bot+37}" fill="#9fb2bf" font-size="12.5" text-anchor="${an}" font-family="Archivo">${dd.getDate()} Dec</text>`;
+  s+=`<text x="${x(q.i)}" y="${bot+20}" fill="#fff" font-size="13.5" font-weight="600" text-anchor="${an}" font-family="Archivo">${q.name.toLowerCase().replace(/(^|\s)\w/g,m=>m.toUpperCase())}</text><text x="${x(q.i)}" y="${bot+37}" fill="#9fb2bf" font-size="12.5" text-anchor="${an}" font-family="Archivo">${dd.getDate()} ${mon(dd)}</text>`;
  });
  document.getElementById('profile').innerHTML = s;
 }
@@ -605,11 +654,16 @@ document.addEventListener('keydown',e=>{ if(!lb.classList.contains('open')) retu
 window.addEventListener('resize',()=>{ if(lb.classList.contains('open')){clamp();apply(false)} });
 document.addEventListener('click',e=>{ const t=e.target.closest('[data-k][data-set]'); if(t && !lb.contains(t)){ e.preventDefault(); openLB(t.dataset.set,t.dataset.k); } });
 
+const TAGS={buy:'Buy',rent:'Rent at Chopta',have:'You have it',opt:'Optional'};
+const KIT=[["Wear it in layers", [["thermal-top", "Thermal top", "buy", 1, "Layer 1. Worn against the skin all day and to sleep in. Get 2 so one can dry.", "₹499", "https://www.decathlon.in/p/8510029/men-thermal-top-for-skiing-bl100-black", "https://www.amazon.in/s?k=thermal+top+men+winter"], ["thermal-bottom", "Thermal bottom", "buy", 1, "Goes under your track pants. This is what keeps your legs warm in the snow.", "₹499", "https://www.decathlon.in/p/8510030/men-thermal-pant-for-skiing-bl100-black", "https://www.amazon.in/s?k=thermal+bottom+men+winter"], ["fleece", "Fleece jacket", "have", 0, "Layer 2. Your thick sweater does this job. A fleece is lighter and dries faster, if you want one.", "₹599", "https://www.decathlon.in/p/8947503/men-s-mountain-hiking-fleece-mh100-half-zip-brown", "https://www.amazon.in/s?k=fleece+jacket+men+winter"], ["snow-jacket", "Padded waterproof jacket, -10 °C", "buy", 1, "Layer 3, and the one big buy. Your current jackets aren't waterproof, so snow melts into them. 12,900 reviews.", "₹3,299", "https://www.decathlon.in/p/8641932/men-s-waterproof-winter-hiking-jacket-comfortable-upto-10-c-nh500-warm-black", "https://www.amazon.in/s?k=waterproof+padded+winter+jacket+men"], ["puffer", "Cheaper option: puffer jacket, 0 °C", "opt", 1, "Warm, but not waterproof. Fine for Gurgaon, and on the trek if you wear it over a sweater and avoid wet snow.", "₹999", "https://www.decathlon.in/p/8370601/men-puffer-jacket-for-trekking-mt50-black", "https://www.amazon.in/s?k=puffer+jacket+men+winter"], ["rain-pants", "Waterproof over-trousers", "buy", 0, "Pull on over track pants and thermals on the snow day. No jeans: they soak through and freeze.", "₹999", "https://www.decathlon.in/p/8796550/men-compact-rain-pant-with-ankle-zip-black-nh500", "https://www.amazon.in/s?k=waterproof+rain+trousers+men"]]], ["Head, hands and feet", [["beanie", "Woollen cap", "buy", 1, "Covers your ears. You lose a lot of heat through your head, especially at night.", "₹299", "https://www.decathlon.in/p/8582751/adult-skiing-hat-simple-navy", "https://www.amazon.in/s?k=woolen+beanie+cap+men"], ["neck", "Neck warmer", "buy", 1, "Better than a muffler: it can't come loose, and you can pull it up over your nose in the wind.", "₹199", "https://www.decathlon.in/p/8042436/winter-neck-warmer-adjustable-black", "https://www.amazon.in/s?k=neck+warmer+winter+fleece"], ["liner-gloves", "Fleece gloves", "buy", 1, "Thin gloves for every day. Wear them inside the snow gloves on the trek.", "₹99", "https://www.decathlon.in/p/8369958/winter-glove-liner-trek100-black", "https://www.amazon.in/s?k=fleece+gloves+winter+men"], ["snow-gloves", "Waterproof snow gloves", "buy", 0, "For the snow day. Fleece gloves soak through in minutes if you touch snow.", "₹899", "https://www.decathlon.in/p/8562916/winter-gloves-for-skiing-gl100-waterproof-black", "https://www.amazon.in/s?k=waterproof+snow+gloves+men"], ["socks", "Wool socks, 2 pairs", "buy", 1, "Wool stays warm even when damp. Buy two packs and keep one dry pair just for sleeping.", "₹599", "https://www.decathlon.in/p/8734168/unisex-winter-socks-with-wool-acrylic-2-pairs-blue-sh100", "https://www.amazon.in/s?k=woolen+socks+men+winter"], ["shoes", "Warm waterproof snow shoes", "opt", 1, "Sports shoes get soaked in snow. Buy these, or rent trek shoes through the trek operator.", "₹2,999", "https://www.decathlon.in/p/8737445/men-s-waterproof-winter-hiking-boots-nh100-black", "https://www.amazon.in/s?k=waterproof+trekking+shoes+men"]]], ["On the trail", [["crampons", "Microspikes", "rent", 0, "Strap-on spikes for icy patches on the Tungnath path. Rent at Chopta for about ₹100–200 a day.", "₹999", "https://www.decathlon.in/p/8642684/hiking-crampons-sh100-black", "https://www.amazon.in/s?k=ice+cleats+crampons+shoes"], ["gaiters", "Gaiters", "rent", 0, "Stop snow from getting into your shoes. Rent at Chopta along with the microspikes.", "₹1,599", "https://www.decathlon.in/p/8758127/gaiter-mt-500-low", "https://www.amazon.in/s?k=snow+gaiters+trekking"], ["pole", "Trekking pole", "rent", 0, "Helps you balance on snow going downhill. Rent one, or buy if you'll trek again.", "₹499", "https://www.decathlon.in/p/8807204/adjustable-hiking-trekking-pole-mt100-blue", "https://www.amazon.in/s?k=trekking+pole"], ["sunglasses", "Dark sunglasses", "buy", 1, "Snow throws the sun back at you; without them your eyes hurt by noon. Category 3 or UV400.", "₹599", "https://www.decathlon.in/p/8738921/category-3-sunglasses-active-100", "https://www.amazon.in/s?k=uv400+sunglasses+men"], ["flask", "Steel flask, 0.5 L", "opt", 1, "Hot water or tea at 3,600 m. Normal bottles go ice-cold.", "₹699", "https://www.decathlon.in/p/9001924/isothermal-hiking-flask-0-5l", "https://www.amazon.in/s?k=vacuum+flask+500ml"], ["backpack", "Day backpack, 25–30 L", "have", 0, "Your college bag works. Leave the big bag at the Rishikesh hotel for the 3 trek days.", "₹2,599", "https://www.decathlon.in/p/8976284/hiking-backpack-30-l-arpenaz-500-brown", "https://www.amazon.in/s?k=trekking+backpack+30+litre"]]]];
+function kit(){
+ document.getElementById('kit').innerHTML = KIT.map(([g,items])=>`<h3 class="kith">${g}</h3><div class="kit">${items.map(([img,name,tag,ggn,why,price,dl,az])=>`<article class="item"><a class="pic" href="${dl}" target="_blank" rel="noopener" aria-label="${name} on Decathlon"><img src="gear/${img}.jpg" alt="${name}" loading="lazy" width="600" height="600"></a><div class="body"><div class="tags"><span class="tag ${tag}">${TAGS[tag]}</span>${ggn?'<span class="tag ggn">Wear in Gurgaon too</span>':''}</div><h4>${name}</h4><p>${why}</p><div class="buyrow"><span class="price">${price}<small> Decathlon</small></span><a class="lk" href="${dl}" target="_blank" rel="noopener">Decathlon</a><a class="lk az" href="${az}" target="_blank" rel="noopener">Amazon</a></div></div></article>`).join('')}</div>`).join('');
+}
+
 /* boot */
 hydrate(); gallery(); layoutGal();
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>render(b.dataset.plan)));
-let start='B'; try{ const q=(new URLSearchParams(location.search).get('opt')||'').toUpperCase(); start = /^[ABC]$/.test(q)?q:(localStorage.getItem('plan')||'B'); }catch(e){}
-render(start);
+render('F');
+kit();
 </script>
 </body>
 </html>
